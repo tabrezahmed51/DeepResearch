@@ -46,7 +46,7 @@ fastapi-cli==0.0.11
 fastapi-cloud-cli==0.1.5
 fastrlock==0.8.3
 fastuuid==0.12.0
-filelock==4.2.1
+filelock==4.3.0
 frozendict==2.4.6
 frozenlist==1.7.0
 fsspec==2026.6.0
